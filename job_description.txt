@@ -1,0 +1,18 @@
+We are looking for a Java Backend Developer.
+
+Required Skills:
+Java
+Spring Boot
+REST APIs
+Microservices
+SQL
+AWS
+Docker
+Git
+
+Responsibilities:
+Develop and maintain backend applications.
+Build REST APIs.
+Work with databases.
+Deploy applications on AWS.
+Collaborate with development teams.
