@@ -1,7 +1,7 @@
 # AI Resume Analyzer
 
 A Python AI project to analyze resumes and give a score using NLP.
-Built during AI/ML training at NareshIT.
+Built during AI/ML training.
 
 This project helps recruiters and students to check how good a resume is
 for a particular job role - in seconds.
@@ -62,3 +62,6 @@ So I built this tool to help students improve their resume before applying.
 
 Usharani - Khammam
 Python | AWS DevOps | AI/ML Learner
+
+<img width="1536" height="1024" alt="sample output" src="https://github.com/user-attachments/assets/d0962952-59f1-488a-bcd9-a07029b73299" />
+
